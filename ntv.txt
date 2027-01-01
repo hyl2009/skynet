@@ -267,9 +267,6 @@ CHC影迷电影,http://bobohome.ignorelist.com:20247/migu?id=952383261
 邯郸新闻综合,http://jwcdnqx.hebyun.com.cn/live/hdxwzh/1500k/tzwj_video.m3u8
 邯郸科技教育,http://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8
 
-武汉新闻综合,https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
-黄石新闻综合,https://huangshifb-live21.cjyun.org/10200/s10200-huangshitv01.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-881db406245fb25ab51e962f0b5b23a1
-
 宜昌三峡综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 宜昌三峡旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 
