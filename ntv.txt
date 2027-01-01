@@ -1,5 +1,4 @@
 #EXTM3U
-
 #EXTINF:-1 tvg-id="CCTV1" group-title="央视频道",CCTV-1 综合
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600001859&cnlid=2024078201
 #EXTINF:-1 tvg-id="CCTV2" group-title="央视频道",CCTV-2 财经
@@ -12,8 +11,6 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?i
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600001818&cnlid=2024078401
 #EXTINF:-1 tvg-id="CCTV5+" group-title="央视频道",CCTV-5+ 体育赛事
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600001817&cnlid=2024078001
-#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" group-title="央视频道",CCTV-6 电影
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?id=cctv6
 #EXTINF:-1 tvg-id="CCTV6" group-title="央视频道",CCTV-6 电影
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600001802&cnlid=2030868901
 #EXTINF:-1 tvg-id="CCTV7" group-title="央视频道",CCTV-7 国防军事
@@ -40,28 +37,18 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?i
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600099502&cnlid=2027249301
 #EXTINF:-1 tvg-id="CCTV17" group-title="央视频道",CCTV-17 农业农村
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600001810&cnlid=2027249401
+
 #EXTINF:-1 group-title="央视频道",CCTV4K
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600002264&cnlid=2029810301
 #EXTINF:-1 group-title="央视频道",CCTV8K
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600156816&cnlid=2026774101
-#EXTINF:-1 group-title="央视频道",CGTN
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600014550&cnlid=2024181701
-#EXTINF:-1 group-title="央视频道",CGTN法语频道
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600084704&cnlid=2024181801
-#EXTINF:-1 group-title="央视频道",CGTN俄语频道
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600084758&cnlid=2024181901
-#EXTINF:-1 group-title="央视频道",CGTN阿拉伯语频道
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600084782&cnlid=2024182001
-#EXTINF:-1 group-title="央视频道",CGTN西班牙语频道
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600084744&cnlid=2024182101
-#EXTINF:-1 group-title="央视频道",CGTN外语纪录频道
-https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600084781&cnlid=2024182301
 #EXTINF:-1 group-title="央视频道",CCTV风云剧场频道
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600099658&cnlid=2025637103
 #EXTINF:-1 group-title="央视频道",CCTV第一剧场频道
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600099655&cnlid=2026874203
 #EXTINF:-1 group-title="央视频道",CCTV怀旧剧场频道
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600099620&cnlid=2026874303
+
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV-1 综合" group-title="央视频道",CCTV-1 综合
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?id=cctv1
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV-2 财经" group-title="央视频道",CCTV-2 财经
@@ -72,6 +59,8 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?id=cctv4
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV-5 体育" group-title="央视频道",CCTV-5 体育
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?id=cctv5
+#EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV-6 电影" group-title="央视频道",CCTV-6 电影
+https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?id=cctv6
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV-7 国防军事" group-title="央视频道",CCTV-7 国防军事
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cctv.cjs?id=cctv7
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV-8 电视剧" group-title="央视频道",CCTV-8 电视剧
@@ -117,6 +106,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?i
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600002485&cnlid=2024060903
 #EXTINF:-1 group-title="卫视频道",广西卫视
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600002509&cnlid=2024060703
+
 #EXTINF:-1 group-title="卫视频道",吉林卫视
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=610007058&cnlid=2051219401
 #EXTINF:-1 group-title="卫视频道",黑龙江卫视
@@ -151,6 +141,7 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?i
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600152137&cnlid=2019927003
 #EXTINF:-1 group-title="卫视频道",中国教育电视台1频道
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600171827&cnlid=2022823801
+
 #EXTINF:-1 group-title="卫视频道",新疆卫视
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600152138&cnlid=2050898603
 #EXTINF:-1 group-title="卫视频道",陕西卫视
@@ -167,7 +158,6 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?i
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600190406&cnlid=2025559103
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600190403&cnlid=2025558003
-
 
 黑龙江频道,#genre#
 黑龙江都市,https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
