@@ -159,6 +159,17 @@ https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?i
 #EXTINF:-1 group-title="卫视频道",西藏卫视
 https://gh-proxy.org/https://raw.githubusercontent.com/TvWasm/cjs/main/cmg.cjs?id=600190403&cnlid=2025558003
 
+卫视频道,#genre#
+农林卫视,http://gxlive.snrtv.com/nlws-SD.m3u8
+延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
+延边卫视,https://srs.iyb983.cn/video/CYS/index.m3u8
+
+浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
+苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
+苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
+
 黑龙江频道,#genre#
 黑龙江都市,https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
 黑龙江影视,https://idclive.hljtv.com:4430/live/hljys_hd.m3u8
@@ -231,12 +242,6 @@ CHC家庭影院,http://139.213.240.6:4203/rtp/239.0.2.149:5670
 CHC影迷电影,http://139.213.240.6:4203/rtp/239.0.2.148:5670
 
 CHC影迷电影,http://bobohome.ignorelist.com:20247/migu?id=952383261
-
-浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-
-苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
-苏州4K,https://live-auth.51kandianshi.com/szgd/csztv4k_hd.m3u8
-苏州4K,https://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
 
 地方频道,#genre#
 长春综合频道,https://p2hs.vzan.com/slowlive/164981377219303011/live.m3u8
@@ -327,6 +332,13 @@ CHC影迷电影,http://bobohome.ignorelist.com:20247/migu?id=952383261
 镇江新闻综合,http://cm-wshls.homecdn.com/live/2aa50.m3u8
 镇江社会民生,http://zjtv-wshls.homecdn.com/live/2aa16.m3u8
 常熟民生频道,http://3gvod.zjgonline.com.cn:1935/live/_definst_/shehuishenghuo_app/chunklist.m3u8
+
+陕西新闻资讯,http://gxlive.snrtv.com/sx1-SD.m3u8
+陕西都市青春,http://gxlive.snrtv.com/sx2-SD.m3u8
+陕西银龄频道,http://gxlive.snrtv.com/sx3-SD.m3u8
+陕西秦腔频道,http://gxlive.snrtv.com/sx5-SD.m3u8
+陕西体育休闲,http://gxlive.snrtv.com/sx7-SD.m3u8
+陕西西部电影,http://gxlive.snrtv.com/sx8-SD.m3u8
 
 西安新闻综合,https://xatv-yt.xiancity.cn/live/1/index.m3u8 
 西安都市频道,https://xatv-yt.xiancity.cn/live/2/index.m3u8 
